@@ -1,4 +1,4 @@
-# Zinciri Kırma 2027 (kişisel dijital uyarlama)
+# Zinciri Kırma (kişisel dijital uyarlama)
 Takvim tasarımı Barış Özcan'ındır (barisozcan.com). Herkese açık yayınlamadan önce izin alın.
 
 ## GitHub Pages
@@ -14,7 +14,10 @@ Takvim tasarımı Barış Özcan'ındır (barisozcan.com). Herkese açık yayın
 - Android, PC: Chrome veya Edge menüsünden "Uygulamayı yükle".
 - iPhone, iPad: Safari > Paylaş > Ana Ekrana Ekle.
 
+## Test
+Adresin sonuna #test-2027-06-15 gibi bir tarih ekleyin; gerçek kayıtlar etkilenmez.
+
 ## Veriler
 Günlük notlar dahil tüm kayıtlar yalnızca o cihazın tarayıcısında durur, cihazlar arası eşitlenmez.
 Taşımak için Ayarlar > Yedek > dosya indir / dosyadan yükle.
-Güncellemede index.html dosyasını değiştirmeniz yeterli.
+Güncellemede index.html ve sw.js dosyalarını değiştirin, sonra uygulamayı bir kez kapatıp açın.
